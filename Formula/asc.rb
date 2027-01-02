@@ -4,26 +4,26 @@
 class Asc < Formula
   desc "A fast, AI-agent friendly CLI for App Store Connect"
   homepage 'https://github.com/rorkai/App-Store-Connect-CLI'
-  version '7.27.0'
+  version '7.27.1'
   license 'MIT'
 
   depends_on macos: :ventura
 
   on_macos do
     if Hardware::CPU.arm?
-      url 'https://github.com/rorkai/App-Store-Connect-CLI/releases/download/7.27.0/asc_7.27.0_macOS_arm64'
-      sha256 '0b2ec136de8a6d731270c7ccf5078ba35f4392401e85c3754ef60256700aaf65'
+      url 'https://github.com/rorkai/App-Store-Connect-CLI/releases/download/7.27.1/asc_7.27.1_macOS_arm64'
+      sha256 'f695942325f41221a0d43108027638b2887ca93ca6f80c378900e69ff8d809f2'
     else
-      url 'https://github.com/rorkai/App-Store-Connect-CLI/releases/download/7.27.0/asc_7.27.0_macOS_amd64'
-      sha256 '06637ab83751acbdaa01599f0c00faf50dbd56cf4f0b6dd8b63db387995c5969'
+      url 'https://github.com/rorkai/App-Store-Connect-CLI/releases/download/7.27.1/asc_7.27.1_macOS_amd64'
+      sha256 'cc7f59981304ff307a39aba7b347626a073fd245aa7c50d2c21ce0ba2c9275cc'
     end
   end
 
   def install
     if Hardware::CPU.arm?
-      bin.install 'asc_7.27.0_macOS_arm64' => 'asc'
+      bin.install 'asc_7.27.1_macOS_arm64' => 'asc'
     else
-      bin.install 'asc_7.27.0_macOS_amd64' => 'asc'
+      bin.install 'asc_7.27.1_macOS_amd64' => 'asc'
     end
   end
 
